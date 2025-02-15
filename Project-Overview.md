@@ -1,6 +1,7 @@
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+This project aims to develop a motion-activated video streaming system using the Beaglebone Black. The primary goal is to create a reliable and efficient system that can detect motion using a PIR sensor, capture video using a USB webcam, and stream the video over UDP to a host PC. The motivation behind this project is to explore the capabilities of the Beaglebone Black in handling real-time video processing and streaming, as well as to gain hands-on experience with embedded Linux systems.
+
+The block diagram below illustrates the hardware components and their interactions:
 
 ```mermaid
 graph TD
@@ -42,17 +43,20 @@ For more information on the Beaglebone Black, please refer to the [official docu
 N/A
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+The source code for this project is organized into several directories, each containing specific components of the system:
 
-ApplicationX code will be hosted in in a repository at [TBD]
+- **nvm**: Contains the code for non-volatile memory management, including `nvm.c` which handles initialization and task management for saving frames.
+- **transcoder**: Contains the code for video transcoding, including `transcoder.c` which handles initialization and task management for processing frames.
+- **osal**: Contains the OS abstraction layer code.
+- **utils**: Contains utility functions used across the project.
+- **camera_cfg**: Contains configuration files for the camera.
+- **image**: Contains image processing functions.
 
-We request X additional repositories for application Y and Z.
-
-## Team project members:
+# Team Project Members
 
 - Brad Powell: Lead Maintainer
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+
+[Schedule Page](https://github.com/cu-ecen-aeld/final-project-bpowell461/wiki/Final-Project-Assignment-Schedule-Page-Tempate)
