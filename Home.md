@@ -1,1 +1,7 @@
-Welcome to the final-project-bpowell461 wiki!
+# Wiki Links
+
+[Project Overview](https://github.com/cu-ecen-aeld/final-project-bpowell461/wiki/Project-Overview)
+
+[Schedule Overview](https://github.com/cu-ecen-aeld/final-project-bpowell461/wiki/Final-Project-Assignment-Schedule-Page-Tempate)
+
+[Project Demo Video](https://github.com/cu-ecen-aeld/final-project-bpowell461/wiki/Final-Project-Video)
