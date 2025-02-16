@@ -44,6 +44,8 @@ N/A
 
 # Source Code Organization
 
+Source code is hosted [here](https://github.com/bpowell461/Beaglebone-Black-Motion-Detector/).
+
 The source code for this project is organized into several directories, each containing specific components of the system:
 
 - **nvm**: Contains the code for non-volatile memory management, including `nvm.c` which handles initialization and task management for saving frames.
