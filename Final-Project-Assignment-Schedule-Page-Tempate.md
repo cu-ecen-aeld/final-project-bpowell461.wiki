@@ -15,5 +15,7 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1         | :heavy_check_mark: | Brad             | [Create Initial Motion Detector Proof-Of-Concept](https://github.com/bpowell461/Beaglebone-Black-Motion-Detector/issues/8) |
+| Sprint 1         | :heavy_check_mark: | Brad             | [Motion Detection: Timeout Algorithm](https://github.com/bpowell461/Beaglebone-Black-Motion-Detector/issues/11) |
 | Sprint 2         | :heavy_check_mark: | Brad             | [Use MJPEG Image Types](https://github.com/bpowell461/Beaglebone-Black-Motion-Detector/issues/9) |
 | Sprint 3         | :heavy_check_mark: | Brad             | [Stream Video over UDP Socket](https://github.com/bpowell461/Beaglebone-Black-Motion-Detector/issues/10)|
+| Sprint 3         | :heavy_check_mark: | Brad             | [Fix UDP Stream Frame Glitches](https://github.com/bpowell461/Beaglebone-Black-Motion-Detector/issues/12)|
