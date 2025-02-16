@@ -48,8 +48,10 @@ Source code is hosted [here](https://github.com/bpowell461/Beaglebone-Black-Moti
 
 The source code for this project is organized into several directories, each containing specific components of the system:
 
-- **nvm**: Contains the code for non-volatile memory management, including `nvm.c` which handles initialization and task management for saving frames.
+- **nvm**: Contains the code for non-volatile memory management, including `nvm.c` which handles initialization and task management for saving and streaming frames.
 - **transcoder**: Contains the code for video transcoding, including `transcoder.c` which handles initialization and task management for processing frames.
+- **camera**: Contains the code for video capturing, including `camera.c` which handles initialization and task management for capturing frames.
+- **detection**: Contains the code for motion detecting, including `detection.c` which handles initialization and task management for detecting motion.
 - **osal**: Contains the OS abstraction layer code.
 - **utils**: Contains utility functions used across the project.
 - **camera_cfg**: Contains configuration files for the camera.
