@@ -125,6 +125,18 @@ graph TD
 
 The video stream uses MJPEG frames sent over UDP. Frames are stored in a ring buffer, and the streaming task dequeues and sends them via a UDP socket when the buffer is not empty.
 
+### Design Constraints
+
+#### Motion Sensor Output
+
+The PIR sensors output a 3.3V signal when motion is detected. The signal timeout can be adjusted using a potentiometer: turning it clockwise increases the timeout, while turning it counter-clockwise decreases it. The minimum timeout is 2.5 seconds, and the maximum is approximately 250 seconds.
+
+Empirical analysis has shown that the only consistent timeout across different sensors is the minimum timeout. For instance, some sensors may change from ~2.5 seconds to 20 seconds with a slight clockwise turn of the potentiometer. To ensure continuous motion detection without gaps, a software-based timeout algorithm was implemented.
+
+#### UDP Packet Size
+
+Sometimes, when using larger UDP packets (around 35k bytes), the video stream becomes choppy and skips frames. Reducing the packet size to 1k bytes improves the stream's smoothness, as the stream viewer parses each packet individually.
+
 # Team Project Members
 
 - Brad Powell: Lead Maintainer
