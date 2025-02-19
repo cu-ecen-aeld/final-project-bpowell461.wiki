@@ -3,7 +3,7 @@
 This page provide's an overview of Brad's contribution to the Motion Detector Streaming project
 
 # Video Outline
-See [video here.](https://youtu.be/kn7PEpxWbXg)
+See [video here.](https://youtu.be/K5vAAhNm6vQ)
 
 The video demonstrates:
 * Demonstration of motion detector.
